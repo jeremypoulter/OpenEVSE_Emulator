@@ -7,6 +7,6 @@ gevent>=26.9.0,<27.0.0
 gevent-websocket>=0.10.1,<1.0.0
 pytest>=9.2.0,<10.0.0
 pytest-cov>=7.1.0,<8.0.0
-PyYAML>=6.0.3,<7.0.0
+PyYAML>=6.0.4,<7.0.0
 requests>=2.34.2,<3.0.0
 paho-mqtt>=2.2.0,<3.0.0
